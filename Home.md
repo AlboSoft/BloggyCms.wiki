@@ -14,4 +14,4 @@ BloggyCMS — легкая и быстрая CMS для блогов, напис
 
 ## 📦 Текущая версия
 
-**BloggyCMS v1.0.0**
+**BloggyCMS v0.1.0-alpha**
