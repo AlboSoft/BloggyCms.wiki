@@ -4,8 +4,7 @@
 
 Каждый контент-блок должен наследоваться от абстрактного класса BaseHtmlBlock и реализовывать обязательные методы:
 
-`
-<?php class MyCustomBlock extends BaseHtmlBlock {
+=class MyCustomBlock extends BaseHtmlBlock {
     
     /**
      * Название блока (отображается в админке)
@@ -43,10 +42,9 @@
     }
 
     /**
-     * Шаблон, в котором контент-блок работает
+     * Базовый шаблон для рендеринга
      */
     public function getTemplate(): string {
         return 'default';
     }
-}
-`
+}=
